@@ -1,4 +1,6 @@
-# FitCoach — personal trainer, nutrição e hábitos (PWA)
+﻿# FitCoach — personal trainer, nutrição e hábitos (PWA)
+
+**App publicado:** https://arenapvp13-pixel.github.io/fitcoach/
 
 React + TypeScript + Tailwind CSS (Vite), PWA instalável, dados 100% locais em IndexedDB (Dexie).
 
